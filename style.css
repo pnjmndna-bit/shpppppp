@@ -687,3 +687,29 @@ body {
     opacity: 1;
     transform: translateY(0) scale(1);
 }
+
+/* HILANGKAN EFEK BIRU SAAT DIKLIK */
+.withdraw,
+.ok-button,
+.back,
+.settings,
+.menu,
+.feature-content {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* HILANGKAN OUTLINE FOKUS */
+.withdraw:focus,
+.ok-button:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+/* TETAP PERTAHANKAN EFEK ANIMASI */
+.withdraw:active,
+.ok-button:active {
+    -webkit-tap-highlight-color: transparent;
+}
