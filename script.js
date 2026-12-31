@@ -5,21 +5,23 @@ const closePopup = document.getElementById("closePopup");
 // KLIK TARIK DANA
 withdrawBtn.addEventListener("click", function () {
 
-    // Tampilkan popup
-    popup.style.display = "flex";
-
-    // Ubah tombol menjadi abu-abu
+    // Animasi tombol menjadi abu-abu
     withdrawBtn.classList.add("withdraw-disabled");
+
+    // Tampilkan popup dengan animasi
+    popup.classList.add("show");
 
 });
 
 // KLIK OK
 closePopup.addEventListener("click", function () {
 
-    // Tutup popup
-    popup.style.display = "none";
+    // Hilangkan popup dengan animasi
+    popup.classList.remove("show");
 
-    // Kembalikan tombol menjadi orange
-    withdrawBtn.classList.remove("withdraw-disabled");
+    // Kembalikan warna tombol setelah popup tertutup
+    setTimeout(() => {
+        withdrawBtn.classList.remove("withdraw-disabled");
+    }, 300);
 
 });
